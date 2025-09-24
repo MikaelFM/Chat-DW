@@ -1,0 +1,178 @@
+body {
+	margin: 0;
+	padding-bottom: 3rem;
+	font-family: "Merriweather", serif;
+}
+
+#cabecalho {
+	position: fixed;
+	top: 0;
+	left: 0;
+	right: 0;
+	background: #ffd1dc;
+	height: 3rem;
+	color: white;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0 1rem;
+	box-sizing: border-box;
+	font-weight: bold;
+	z-index: 1;
+}
+
+.logo {
+	height: 110px;
+}
+
+.cabecalho-logo-wrapper {
+	flex: 1;
+	display: flex;
+	justify-content: center;
+}
+
+#botao {
+	background: #ff2d77;
+	border: none;
+	font-weight: bold;
+	color: #ffffff;
+	padding: 0.5rem 1rem;
+	border-radius: 3px;
+	cursor: pointer;
+	margin-left: auto;
+	margin-right: 0;
+}
+
+#botao:hover {
+	background: #717171;
+}
+
+#form {
+	background: #ffd1dc;
+	padding: 0.25rem;
+	position: fixed;
+	bottom: 0;
+	left: 0;
+	right: 0;
+	display: flex;
+	height: 3rem;
+	box-sizing: border-box;
+	backdrop-filter: blur(10px);
+}
+
+#input {
+	border: none;
+	padding: 0 1rem;
+	flex-grow: 1;
+	border-radius: 2rem;
+	margin: 0.25rem;
+}
+
+#input:focus {
+	outline: none;
+}
+
+#form > button {
+	background: #ff2d77;
+	border: none;
+	padding: 0 1rem;
+	margin: 0.25rem;
+	border-radius: 3px;
+	outline: none;
+	color: #fff;
+	font-weight: bold;
+	cursor: pointer;
+}
+
+#form > button:hover {
+	background: #717171;
+}
+
+#messages {
+	background: #fff8f0;
+	list-style-type: none;
+	margin: 0;
+	padding: 3rem 0.3rem 1rem 0.3rem;
+}
+
+.user-color-1 {
+	background: #eba9d7 !important;
+}
+.user-color-2 {
+	background: #ffaaa5 !important;
+}
+.user-color-3 {
+	background: #ffdac1 !important;
+}
+.user-color-4 {
+	background: #ffd1dc !important;
+}
+
+#messages > li.sent-by-user {
+	text-align: right;
+	border-radius: 30px 50px 0 30px;
+	margin-left: auto;
+	margin-right: 0;
+}
+
+#messages > li {
+	margin: 2rem;
+	padding: 2rem;
+	border-radius: 0 30px 30px 50px;
+	width: fit-content;
+	text-align: left;
+	margin-left: 0;
+	margin-right: auto;
+	box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+#messages > li,
+#messages > li.sent-by-user {
+	word-break: break-word;
+	white-space: pre-line;
+	max-width: 40em;
+}
+
+#messages > li.user-status {
+	display: flex;
+	margin: 0 auto;
+	font-style: italic;
+	text-align: center;
+	background: none;
+	border: none;
+	font-weight: 600;
+	padding: 0.5rem;
+	box-shadow: none;
+}
+
+.msg-header {
+	font-size: 1rem;
+	background: rgba(255, 255, 255, 0.283);
+	padding: 0.2em 0.5em;
+	border-radius: 8px;
+	display: inline-block;
+	margin-bottom: 0.3em;
+}
+
+.msg-time {
+	font-size: 12px;
+	color: #666;
+	margin: 0 0 0 50px;
+	text-align: right;
+	float: right;
+}
+
+#messages > li {
+	animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+	from {
+		opacity: 0;
+		transform: translateY(10px);
+	}
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}

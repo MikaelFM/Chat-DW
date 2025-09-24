@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta name="viewport" content="width=device-width,initial-scale=1.0" />
+		<title>Socket.IO chat</title>
+		<link rel="stylesheet" type="text/css" href="/css/index.css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Merriweather:opsz,wght@18..144,300..900&display=swap"
+			rel="stylesheet"
+		/>
+	</head>
+	<body>
+		<header id="cabecalho">
+			<div class="cabecalho-logo-wrapper">
+				<img src="/img/farchat2.png" class="logo" alt="FarChat Logo" />
+			</div>
+			<button id="botao">Sair</button>
+		</header>
+		<ul id="messages"></ul>
+		<form id="form" action="">
+			<input type="hidden" id="user_id" value="<%= user_id %>" />
+			<input id="input" autocomplete="off" /><button>Enviar</button>
+		</form>
+	</body>
+	<script src="/socket.io/socket.io.js"></script>
+	<script src="/js/script.js"></script>
+</html>
